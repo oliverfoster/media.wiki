@@ -20,7 +20,7 @@ The more video we do, the more problematic it becomes using a third-party librar
 * HTML (For layouts)
 * WOFF (For iconography, thanks to [VideoJS fonts](https://github.com/videojs/font/blob/master/LICENSE))
 
-### Indirect helper
+### Indirect helpers
 * [jQuery](https://jquery.com/) (For some integrations and ideas)
 * [Backbone](http://backbonejs.org/) (For inheritance and class ideas)
 
