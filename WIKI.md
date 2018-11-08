@@ -1,19 +1,16 @@
 ### What is it?
-`Media` and `MediaUI` are two parts of a browser based media playing framework. 
+`Media` and `MediaUI` are two parts of a browser-based media-playing framework. 
 
 ### Another browser media player you say? 
 This player is specifically designed to overcome some issues we've been having in the [Adapt Community](https://github.com/adaptlearning) with [mediaelementjs](https://www.mediaelementjs.com/).
 
-* Layout thrashing
-* High resource utilisation
+* Layout thrashing / high resource utilisation
 * Not designed for single page web application
-* Difficult to modify and extend
-* Badly integrates evergreen third party libraries
-* Cannot detach from its source tag
-* Too tightly coupled to itself
-* Overly complicated accessibility
-* Cannot cover the window with controls and captions visible
-* etc etc
+* Difficult to modify and extend / too tightly coupled
+* Evergreen third party libraries integration keeps breaking (understandably)
+* Accessibility is too heavy
+
+The more video we do, the more problematic it becomes using a third-party library. We do love mediaelementjs, but it seems time to move on.
 
 ### Languages, frameworks and dialects
 * ES5 JavaScript (ES6 is too heavy and allows too many extras for basic IE11 support)
@@ -37,14 +34,14 @@ This player is specifically designed to overcome some issues we've been having i
 ### Structure
 #### `Util`
 This section of the framework is responsible for smoothing JavaScript and DOM APIs across the browser environments.
-It implements a small set of ajax, class, properties, animation frame and dom helpers. It is based strongly on Backbone and jQuery but without direct dependency (as the library needs to be self contained).
+It implements a small set of ajax, class, property, animation frame and DOM helpers. It is based strongly on Backbone and jQuery but without direct dependency, as the library needs to be self contained.
 
 #### `Media`
-This part of the framework adds, modifies or re-implements parts of the [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement) API. It has a 1:1 relationship with the Element it represents, routing and supplementing the behaviours of that element.
+This part of the framework adds, modifies or re-implements parts of the [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement) API. It has a 1:1 relationship with the Element it represents, routing and supplementing the behaviours of that element. It contains some of the core functionality required to make a cross-platform player without having to pick a View framework (Backbone, VueJS, React etc).
 
 #### `MediaUI`
-This is the front end behaviour, extending `Media` to provide the assignable foundations of a media player but with no layout or styling. It includes the language files referenced above.  
-Note: All `MediaUI` behaviours must be architecturally separate from their DOM representations, the layout and style-sheet of the must be replaceable. As much as possible, each unit of behaviour must be represented independently and be independently assignable, distinct behaviours should not cross utilise each other but instead be structured hierarchically.
+This is the front end behaviour, extending `Media` to provide the assignable foundations of a media player but without layout or styling. It includes the language files referenced above.  
+Note: All `MediaUI` behaviours must be architecturally separate from their DOM representations, the layout and style-sheet of the user interface must be replaceable. As much as possible, each unit of behaviour must be represented independently and be independently assignable, distinct behaviours should not cross utilise each other but instead be structured hierarchically.
 
 ##### `Default Layout`
 This section is bundled with `MediaUI`, it provides a template, style-sheet and font for a basic media player. 
