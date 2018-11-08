@@ -1,5 +1,3 @@
-Welcome to the media wiki!
-
 ### What is it?
 `Media` and `MediaUI` are two parts of a browser based media playing framework. 
 
