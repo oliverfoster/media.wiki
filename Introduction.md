@@ -14,11 +14,13 @@ The more video we do, the more problematic it becomes using a third-party librar
 
 ### Languages, frameworks and dialects
 * ES5 JavaScript (ES6 is too heavy and allows too many extras for basic IE11 support)
-* [LESS](http://lesscss.org) (For compiling, minify and producing source maps for stylesheets)
+* [LESS](http://lesscss.org) (For compiling, minifying and producing source maps for style-sheets)
 * JSON (ARIA labels for controls, thanks to [VideoJS](https://github.com/videojs/video.js/tree/master/lang))
 * [ARIA](https://www.w3.org/WAI/standards-guidelines/aria/) (For accessibility)
 * HTML (For layouts)
 * WOFF (For iconography, thanks to [VideoJS fonts](https://github.com/videojs/font/blob/master/LICENSE))
+* [Closure Compiler](https://www.npmjs.com/package/google-closure-compiler) (For compiling, minifying and producting source-maps for the JavaScript)
+* [Java](https://www.java.com/en/download/) (Closure Compiler is written in Java and need a run-time environment)
 
 ### Indirect helpers
 * [jQuery](https://jquery.com/) (For some integrations and ideas)
