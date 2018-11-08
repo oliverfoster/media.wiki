@@ -53,4 +53,4 @@ This section is bundled with `MediaUI`, it provides a template, style-sheet and 
 4. Behaviours must be easy to extend and read
 5. The run-time interface must be enumerable-with-intent, allowing developers to see which parts of the API are intended to be used
 6. Best efforts must be made to avoid layout thrashing and cpu utilisation
-7. The framework should always inform the developer when it cannot perform a function or unable to find an API
+7. The framework should always inform the developer when it cannot perform a function or is unable to find an API
