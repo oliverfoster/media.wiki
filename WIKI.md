@@ -49,7 +49,7 @@ This section is bundled with `MediaUI`, it provides a template, style-sheet and 
 ### Intent
 1. All parts of the framework must be accessible for modification at run-time
 2. Each part of the framework must not depend on any tier above it
-3. Run-time DOM changes to the HTMLMediaElement and its children or framework configurations must have an immediate effect
+3. Run-time changes to the HTMLMediaElement and its children or to the framework configurations must have an immediate effect
 4. Behaviours must be easy to extend and read
 5. The run-time interface must be enumerable-with-intent, allowing developers to see which parts of the API are intended to be used
 6. Best efforts must be made to avoid layout thrashing and cpu utilisation
