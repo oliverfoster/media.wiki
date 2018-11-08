@@ -45,7 +45,7 @@ This part of the framework adds, modifies or re-implements parts of the [HTMLMed
 This is the front end behaviour, extending `Media` to provide the assignable foundations of a media player but without layout or styling. It includes the language files referenced above.  
 Note: All `MediaUI` behaviours must be architecturally separate from their DOM representations, the layout and style-sheet of the user interface must be replaceable. As much as possible, each unit of behaviour must be represented independently and be independently assignable, distinct behaviours should not cross utilise each other but instead be structured hierarchically.
 
-##### `Default Layout`
+##### [`Default Layout`](https://github.com/cgkineo/media/wiki/MediaUI_DefaultLayout)
 This section is bundled with `MediaUI`, it provides a template, style-sheet and font for a basic media player. 
 
 ### Intent
