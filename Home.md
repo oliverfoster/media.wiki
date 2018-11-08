@@ -34,14 +34,14 @@ The more video we do, the more problematic it becomes using a third-party librar
 * Safari (iOS, OSX).
 
 ### Structure
-#### `Util`
+#### [`Util`](https://github.com/cgkineo/media/wiki/Util)
 This section of the framework is responsible for smoothing JavaScript and DOM APIs across the browser environments.
 It implements a small set of ajax, class, property, animation frame and DOM helpers. It is based strongly on Backbone and jQuery but without direct dependency, as the library needs to be self contained.
 
-#### `Media`
+#### [`Media`](https://github.com/cgkineo/media/wiki/Media)
 This part of the framework adds, modifies or re-implements parts of the [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement) API. It has a 1:1 relationship with the Element it represents, routing and supplementing the behaviours of that element. It contains some of the core functionality required to make a cross-platform player without having to pick a View framework (Backbone, VueJS, React etc).
 
-#### `MediaUI`
+#### [`MediaUI`](https://github.com/cgkineo/media/wiki/MediaUI)
 This is the front end behaviour, extending `Media` to provide the assignable foundations of a media player but without layout or styling. It includes the language files referenced above.  
 Note: All `MediaUI` behaviours must be architecturally separate from their DOM representations, the layout and style-sheet of the user interface must be replaceable. As much as possible, each unit of behaviour must be represented independently and be independently assignable, distinct behaviours should not cross utilise each other but instead be structured hierarchically.
 
